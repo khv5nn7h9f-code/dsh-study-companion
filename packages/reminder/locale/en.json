@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Progress Reminder",
+    "description": "When the model runs consecutive tool-only rounds without writing anything to the user (20 by default), one incremental progress report is requested before the next model request; because a text-only report would end the turn, one more step is steered so the task keeps going. The Settings → Study mode page edits the threshold, wording and scope."
+  }
+}

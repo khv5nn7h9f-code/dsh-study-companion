@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Turn Archive (Markdown notes)",
+    "description": "When a turn closes, its questions and answer points are written as one faithful Markdown note into a configured directory (e.g. an Obsidian vault) — no extra model call; steering additions land as -r1 revisions. Only genuine user input is archived: harness context, time samples and this plugin's own policy messages are filtered out."
+  }
+}

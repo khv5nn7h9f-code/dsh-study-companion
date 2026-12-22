@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Study Mode",
+    "description": "A study/research companion in three independently toggleable rows: the study-mode row (a Socratic teaching policy injected once per turn), the study-archive row (per-turn Markdown notes written into your vault directory), and the study-reminder row (an incremental progress report request when the model runs silent). The plugin detail page carries one switch per row; the Settings → Study mode page edits texts, directories, thresholds and migrates legacy single-row settings."
+  }
+}

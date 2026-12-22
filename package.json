@@ -1,0 +1,88 @@
+{
+  "name": "dsh-study-companion",
+  "version": "0.2.0",
+  "description": "A study/research companion for DeepSeek Harness in three independently toggleable rows: the Socratic teaching policy injected once per turn (study-mode row), per-turn Markdown archiving of questions and answer points into a notes vault (study-archive row), and the inherited progress reminder that keeps a silent agent reportable (study-reminder row). Split design after dsh-plugin-wallpaper-engine; the reminder row is adapted from dsh-progress-nudge (MIT, © NedFlanders).",
+  "type": "module",
+  "main": "index.js",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "packages/archive/lib/index.js",
+    "packages/archive/package.json",
+    "packages/archive/cordis.patch.yml",
+    "packages/archive/locale/*.json",
+    "packages/archive/icon.svg",
+    "packages/reminder/lib/index.js",
+    "packages/reminder/package.json",
+    "packages/reminder/cordis.patch.yml",
+    "packages/reminder/locale/*.json",
+    "packages/reminder/icon.svg",
+    "README.md",
+    "USAGE.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-client-connection"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.3.0-rc.1 <0.4.0-0"
+  },
+  "dependencies": {
+    "dsh-study-companion-archive": "file:packages/archive",
+    "dsh-study-companion-reminder": "file:packages/reminder"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-llm": ">=0.2.0-rc.2",
+    "@deepseek-ai/schemastery": "^3.18.2"
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "study",
+    "learning",
+    "socratic",
+    "archive",
+    "obsidian",
+    "notes",
+    "progress",
+    "reminder",
+    "settings"
+  ],
+  "author": "NedFlanders (upstream); dsh-study-mode fork",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-name/dsh-study-mode.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-name/dsh-study-mode/issues"
+  },
+  "homepage": "https://github.com/your-name/dsh-study-mode#readme"
+}

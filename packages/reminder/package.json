@@ -1,0 +1,38 @@
+{
+  "name": "dsh-study-companion-reminder",
+  "version": "0.2.0",
+  "description": "Progress reminder row of dsh-study-mode: when the model runs consecutive tool-only rounds without writing anything to the user, one incremental progress report is requested before the next model request, and a text-only report is steered into one more step. Adapted from dsh-progress-nudge (MIT, © NedFlanders).",
+  "type": "module",
+  "main": "lib/index.js",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./lib/index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "lib/index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "package.json"
+  ],
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.3.0-rc.1 <0.4.0-0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-llm": ">=0.2.0-rc.2",
+    "@deepseek-ai/schemastery": "^3.18.2"
+  },
+  "keywords": ["dsh", "dsh-plugin", "study", "progress", "reminder"],
+  "license": "MIT"
+}

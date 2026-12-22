@@ -1,0 +1,16 @@
+# Standalone bundle patch for dsh-study-mode-reminder.
+#
+# Inert when the package is installed as a dependency of dsh-study-mode (the
+# main bundle's patch owns the row); effective only if this package is ever
+# installed as a standalone bundle.
+- insert:
+    - id: study-reminder
+      name: dsh-study-companion-reminder
+      config:
+        threshold: 20
+        repeat: true
+        continueAfterReport: true
+        includeSubagents: false
+        teamScope: lead
+        language: zh-CN
+        text: ''

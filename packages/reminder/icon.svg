@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Study Mode Reminder">
+  <circle cx="32" cy="34" r="22" fill="#4b6cc1"/>
+  <circle cx="32" cy="34" r="17" fill="#ffffff"/>
+  <path d="M32 24 v11 l8 6" stroke="#4b6cc1" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <rect x="26" y="6" width="12" height="5" rx="2.5" fill="#4b6cc1"/>
+  <path d="M46 12 l6 6" stroke="#4b6cc1" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="32" cy="34" r="2.4" fill="#f2a33c"/>
+</svg>

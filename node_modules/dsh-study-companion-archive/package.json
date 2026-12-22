@@ -1,0 +1,38 @@
+{
+  "name": "dsh-study-companion-archive",
+  "version": "0.2.0",
+  "description": "Turn-archive row of dsh-study-mode: when a turn closes, its questions and answer points are written as one faithful Markdown note into a configured directory (e.g. an Obsidian vault folder) — with an optional per-turn AI summary (single ctx.llm.stream call, opt-in). Ships a parameter-free /study-archive/test-archive probe route for the Settings page's test-write button.",
+  "type": "module",
+  "main": "lib/index.js",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./lib/index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "lib/index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "package.json"
+  ],
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.3.0-rc.1 <0.4.0-0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-llm": ">=0.2.0-rc.2",
+    "@deepseek-ai/schemastery": "^3.18.2"
+  },
+  "keywords": ["dsh", "dsh-plugin", "study", "archive", "obsidian", "notes"],
+  "license": "MIT"
+}

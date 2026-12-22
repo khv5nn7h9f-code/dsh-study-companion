@@ -1,0 +1,39 @@
+# Bundle patch layer for dsh-study-mode.
+#
+# Three rows, one per feature — the Plugins detail page renders each as an
+# independently toggleable switch (the row toggle replaces the old
+# per-feature checkboxes):
+#
+#   study-mode    (this package)     — the Socratic study policy row
+#   study-archive (packages/archive) — per-turn Markdown archiving
+#   study-reminder (packages/reminder) — the inherited progress reminder
+#
+# Values below are the shipped defaults; override any of them from the
+# profile's cordis.patch.yml with a top-level `- id: <row id>` entry (or from
+# the Settings page, which writes those same overrides), so the choice
+# survives package upgrades.
+- insert:
+    - id: study-mode
+      name: dsh-study-companion
+      config:
+        studyText: ''
+        language: zh-CN
+        includeSubagents: false
+        teamScope: lead
+    - id: study-archive
+      name: dsh-study-companion-archive
+      config:
+        archiveDir: ''
+        includeSubagents: false
+        teamScope: lead
+        language: zh-CN
+    - id: study-reminder
+      name: dsh-study-companion-reminder
+      config:
+        threshold: 20
+        repeat: true
+        continueAfterReport: true
+        includeSubagents: false
+        teamScope: lead
+        language: zh-CN
+        text: ''

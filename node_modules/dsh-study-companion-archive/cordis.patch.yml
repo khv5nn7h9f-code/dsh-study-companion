@@ -1,0 +1,13 @@
+# Standalone bundle patch for dsh-study-mode-archive.
+#
+# Inert when the package is installed as a dependency of dsh-study-mode (the
+# main bundle's patch owns the row); effective only if this package is ever
+# installed as a standalone bundle.
+- insert:
+    - id: study-archive
+      name: dsh-study-companion-archive
+      config:
+        archiveDir: ''
+        includeSubagents: false
+        teamScope: lead
+        language: zh-CN
